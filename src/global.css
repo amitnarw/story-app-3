@@ -1,0 +1,91 @@
+@import 'tailwindcss/theme.css' layer(theme);
+@import 'tailwindcss/preflight.css' layer(base);
+@import 'tailwindcss/utilities.css';
+@import 'nativewind/theme';
+
+@source './**/*.{ts,tsx}';
+
+/*
+ * Loom — "Bone"
+ * Values here are compile-time fallbacks. Runtime values live in
+ * src/theme/tokens.ts and are injected by the ThemeProvider.
+ */
+@theme {
+  --color-paper: #060606;
+  --color-surface: #1c1715;
+  --color-surface-2: #352c27;
+  --color-surface-3: #443831;
+  --color-ink: #f5efe8;
+  --color-ink-soft: #d4ccc1;
+  --color-muted: #948b82;
+  --color-line: #3d332d;
+  --color-warm: #625346;
+  --color-warm-ink: #f6f1ea;
+  --color-control: #352c27;
+  --color-control-ink: #f5efe8;
+  --color-clay: #c89b74;
+  --color-accent: #c89b74;
+  --color-accent-on: #161311;
+  --color-danger: #e0766a;
+
+  --font-sans: 'Geist_400Regular';
+  --font-sans-medium: 'Geist_500Medium';
+  --font-sans-semibold: 'Geist_600SemiBold';
+  --font-display: 'Fraunces_600SemiBold';
+  --font-display-regular: 'Fraunces_400Regular';
+  --font-display-medium: 'Fraunces_500Medium';
+  --font-display-semibold: 'Fraunces_600SemiBold';
+  --font-display-bold: 'Fraunces_700Bold';
+  --font-display-italic: 'Fraunces_400Regular_Italic';
+
+  --spacing: 4px;
+
+  --radius-plate: 6px;
+  --radius-card: 36px;
+  --radius-sheet: 32px;
+  --radius-pill: 999px;
+
+  --text-display: 40px;
+  --text-display--line-height: 1.2;
+  --text-display--letter-spacing: -0.02em;
+  --text-title: 30px;
+  --text-title--line-height: 1.1;
+  --text-title--letter-spacing: -0.02em;
+  --text-headline: 21px;
+  --text-headline--line-height: 1.25;
+  --text-headline--letter-spacing: -0.01em;
+  --text-subtitle: 16.5px;
+  --text-subtitle--line-height: 1.4;
+  --text-subtitle--letter-spacing: 0em;
+  --text-body: 16px;
+  --text-body--line-height: 1.55;
+  --text-small: 14px;
+  --text-small--line-height: 1.45;
+  --text-caption: 12px;
+  --text-caption--line-height: 1.35;
+  --text-caption--letter-spacing: 0.01em;
+  --text-label: 11.5px;
+  --text-label--line-height: 1.3;
+  --text-label--letter-spacing: 0.02em;
+  --text-numeric: 13px;
+  --text-numeric--line-height: 1.25;
+}
+
+:root {
+  --color-paper: #050508;
+  --color-surface: #14141b;
+  --color-surface-2: #1c1c26;
+  --color-surface-3: #282836;
+  --color-ink: #f8f6f2;
+  --color-ink-soft: #e2ddd5;
+  --color-muted: #9a96a1;
+  --color-line: #2b2b36;
+  --color-warm: #242129;
+  --color-warm-ink: #f8f6f2;
+  --color-control: #20202b;
+  --color-control-ink: #f8f6f2;
+  --color-clay: #e09f6e;
+  --color-accent: #e09f6e;
+  --color-accent-on: #09090d;
+  --color-danger: #ff6b6b;
+}
