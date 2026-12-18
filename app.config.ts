@@ -3,7 +3,7 @@ import type { ExpoConfig } from 'expo/config';
 const config: ExpoConfig = {
   name: 'Love Story: Hindi Love Stories',
   slug: 'love-story-hindi-love-stories',
-  version: '1.0.0',
+  version: '7.0.0',
   orientation: 'portrait',
   icon: './assets/images/icon.png',
   scheme: 'lovestory3',
@@ -15,9 +15,9 @@ const config: ExpoConfig = {
     supportsTablet: true,
   },
   android: {
-    versionCode: 1,
+    versionCode: 7,
     adaptiveIcon: {
-      backgroundColor: '#E4D9CE',
+      backgroundColor: '#CECDCB',
       foregroundImage: './assets/images/android-icon-foreground.png',
       backgroundImage: './assets/images/android-icon-background.png',
     },

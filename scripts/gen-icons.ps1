@@ -109,18 +109,12 @@ $bg = Fill-Canvas 1024 1024 $bgColor
 Save-Bitmap $bg "$outImages\android-icon-background.png"
 $bg.Dispose()
 
-# ---------- 4. splash icons (512) ----------
-$splash = New-SquareBitmap $src 512 1.0
-Save-Bitmap $splash "$outImages\splash-icon.png"
-Save-Bitmap $splash "$outImages\splash-icon-dark.png"
-$splash.Dispose()
-
-# ---------- 5. favicon (64) ----------
+# ---------- 4. favicon (64) ----------
 $fav = New-SquareBitmap $src 64 1.0
 Save-Bitmap $fav "$outImages\favicon.png"
 $fav.Dispose()
 
-# ---------- 6. mipmap launcher icons (png replacing webp) ----------
+# ---------- 5. mipmap launcher icons (png replacing webp) ----------
 $densities = @(
   @{ name="mdpi";    s=48;  a=72 },
   @{ name="hdpi";    s=72;  a=108 },
